@@ -1,0 +1,10 @@
+flask
+gunicorn
+numpy
+scipy
+scikit-learn
+pillow
+requests
+fpdf2
+# optional, only for uploading real GeoTIFFs:
+# rasterio
